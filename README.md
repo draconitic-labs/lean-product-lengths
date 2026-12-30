@@ -42,7 +42,9 @@ Take $H=\lfloor N/(3e)\rfloor$. Use $\pi(H)\lceil\log_2 N\rceil\ge H$, $4eH\ge N
 
 ## Relation to Erdős 786
 
-[Shisheng Li](https://arxiv.org/abs/2609.37471) answered [Erdős 786](https://www.erdosproblems.com/786). These results concern the lengths needed when very few entries are missing. A [separate argument](BOUND.md) deals with a deletion fraction $\delta$ tending to zero more slowly than any power of $N$. In that range it gives $(1+o(1))\log N/\log(1/\delta)$ for the worst shorter length. The argument in that note is on paper. Its [missing multiples estimate](Lengths/Missing.lean) and [exchange rule](Lengths/Carry.lean) are formalized. The finite test, integer window and polynomial cutoff above are fully formalized.
+[Shisheng Li](https://arxiv.org/abs/2609.37471) answered [Erdős 786](https://www.erdosproblems.com/786). [Yi Yu](https://zenodo.org/records/24804843) then proved, for all large $N$, that deleting up to a constant times $N^{r/(r+1)}$ entries leaves a relation of lengths $r$ and $r+1$ with all entries distinct. The existence half of the polynomial cutoff above follows from Yu’s theorem. The finite test, the billion example and the Lean proof are what this repository adds.
+
+These results concern the lengths needed when very few entries are missing. A [separate argument](BOUND.md) deals with a deletion fraction $\delta$ tending to zero more slowly than any power of $N$. In that range it gives $(1+o(1))\log N/\log(1/\delta)$ for the worst shorter length. The argument in that note is on paper. Its [missing multiples estimate](Lengths/Missing.lean) and [exchange rule](Lengths/Carry.lean) are formalized. The finite test, integer window and polynomial cutoff above are fully formalized.
 
 ## Check the proofs and examples
 
